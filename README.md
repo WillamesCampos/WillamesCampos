@@ -1,6 +1,6 @@
 # Hi, I'm Willames Campos 👋
 
-### Senior Backend Engineer · Python · Django · FastAPI · Distributed Systems
+### Senior Backend Engineer · Applied AI · Python · Django & FastAPI · Distributed Systems · Microservices
 
 📍 Aracaju, Brazil · 🌎 Working remotely · 🇬🇧 Professional English
 
