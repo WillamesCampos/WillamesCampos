@@ -1,181 +1,84 @@
-# 👋 Hi, I'm Willames de Jesus Campos
+# Hi, I'm Willames Campos 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=flat-square)](https://www.linkedin.com/in/willamescampos/)
-[![Gmail](https://img.shields.io/badge/gmail-red?logo=gmail&style=flat-square)](mailto:willwjccampos@gmail.com)
+### Senior Backend Engineer · Python · Django · FastAPI · Distributed Systems
 
----
+📍 Aracaju, Brazil · 🌎 Working remotely · 🇬🇧 Professional English
 
-## Senior Backend Engineer | Python • FastAPI • Django • REST APIs • Microservices • Cloud
-
-I’m a Senior Backend Engineer with 5+ years of experience building scalable, reliable, and business-critical backend systems using Python, FastAPI, Django, REST APIs, microservices, distributed systems, asynchronous processing, and cloud-native services.
-
-My work focuses on backend architecture, API design, performance optimization, system reliability, integrations, asynchronous workflows, and cloud-based services on AWS and GCP.
-
-I also use AI-assisted development workflows with Claude AI, Cursor, OpenSpec, and agent-based practices to support technical planning, specification-driven development, implementation, and delivery quality.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/willamescampos/)
+[![Email](https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white&style=for-the-badge)](mailto:willwjccampos@gmail.com)
 
 ---
 
-## 🚀 Impact Highlights
+## About me
 
-- Supported backend platforms serving **100–10,000+ users** across enterprise clients.
-- Reduced onboarding workflows from **4 hours to 5 minutes**, improving operational efficiency by **92.5%**.
-- Reduced deployment time by **67%** by improving CI/CD pipelines with GitHub Actions, Docker, and Docker Compose.
-- Reduced recurring production incidents from **30 to 4 per month** by resolving security, logging, and data exposure issues.
-- Improved notification feature development speed by **83%** through reusable architecture, design patterns, and better service organization.
+I'm a backend engineer with **5+ years of experience** building REST APIs,
+microservices and event-driven systems with **Python, Django, FastAPI and
+Flask** for marketplace, B2B and financial operations.
 
----
+I care about the parts of backend work that keep a product healthy in
+production: performance, reliability, security and a delivery pipeline you
+can trust. I'm used to owning systems end to end, from the design document to
+the Kubernetes deployment and the Datadog dashboard. I also enjoy joining
+existing codebases and improving them incrementally, without unnecessary
+rewrites.
 
-## 🧑‍💻 About Me
+Today I'm a **Senior Software Engineer at Luizalabs (Magalu)**, one of Brazil's
+largest e-commerce platforms, working on B2B marketplace services on Google
+Cloud.
 
-I have worked across backend systems for marketplaces, financial platforms, corporate education, integrations, reporting APIs, notification systems, and cloud-native services.
+## Highlights
 
-My core stack is Python, FastAPI, Django, Django REST Framework, PostgreSQL, Redis, Celery, Docker, AWS, GCP, and CI/CD.
+| | |
+|---|---|
+| ⚡ **Performance** | Redesigned a critical order-cancellation job with paginated batches and bounded concurrency: **‑97% peak memory, 7× faster**, and the production backlog cleared with no more out-of-memory failures |
+| 🧠 **Caching** | Led the design of in-memory + Redis caching across four microservices: **‑99.6% calls** to the busiest endpoint and **~20% less total API traffic** |
+| 🔐 **Security** | Integrated OAuth 2.0 / OIDC into a card-data encryption service; fixed data exposure in logs and files, cutting recurring incidents from **30 to 4 per month** |
+| 📨 **Event-driven** | Built a Pub/Sub + Elasticsearch worker from scratch, deployed on Kubernetes with Argo CD and KEDA queue-based autoscaling |
+| 🚀 **Delivery** | **‑67% deployment time** with GitHub Actions and Docker; onboarding cut from **4 hours to 5 minutes** with a batch pipeline |
+| 🧩 **Design** | Abstract Factory redesign of notification workflows: new channels built and tested **83% faster** |
 
-Over the last few years, I’ve worked on:
+## Experience
 
-- Scalable REST APIs and backend services
-- Microservices and service-to-service communication
-- Asynchronous processing and background jobs
-- Event-driven workflows and message-driven systems
-- Cloud-native applications on AWS and GCP
-- API integrations with third-party platforms
-- Performance optimization and database tuning
-- AI-assisted development workflows using Claude AI, Cursor, and OpenSpec
+| Company | Role | Period | Focus |
+|---|---|---|---|
+| **Luizalabs (Magalu)** | Senior Software Engineer | 2026 – present | B2B marketplace microservices, caching, event-driven workers, GCP, Kubernetes, Datadog |
+| **Inspand** | Backend Engineer | 2025 – 2026 | Sole backend engineer of the core platform (100–10,000 users per client), OAuth 2.0/JWT, AWS ECS |
+| **Movva** | Backend Engineer | 2022 – 2025 | Notification platform, Twilio/Zenvia/Salesforce integrations, Flask/FastAPI/Django on GCP |
+| **Arbache Innovations** | Backend Engineer | 2021 – 2022 | Competency-assessment platform with Django, Celery, Redis and AWS |
 
----
+## Projects
 
-## 🧠 Core Technical Skills
+### 🎴 [Anki Generator](https://github.com/WillamesCampos/anki_generator)
+**Objective:** an AI-powered flashcard platform with spaced repetition, AI study feedback, WhatsApp reminders and export to Anki's `.apkg` format, built as a production-style monorepo.
+**Technologies:** Python · Django · DRF · FastAPI · PostgreSQL · MongoDB · Redis · Celery · RabbitMQ · React · Docker · GitHub Actions
 
-### Backend & APIs
-- Python
-- FastAPI
-- Django
-- Django REST Framework
-- Flask
-- REST APIs
-- API Design
-- Authentication, permissions, OAuth2, JWT
-- Microservices
+### 🔔 [Notification System](https://github.com/WillamesCampos/notification-producer-api)
+**Objective:** an event-driven notification pipeline in which a producer API publishes events to Kafka and a consumer service stores them idempotently and serves them over REST.
+**Technologies:** Python · FastAPI · Apache Kafka · aiokafka · MongoDB · Docker Compose
 
-### Architecture & Systems
-- Distributed Systems
-- Event-Driven Architecture
-- Message-Driven Systems
-- System Design
-- Service-to-Service Communication
-- Scalability and Reliability
-- Performance Optimization
+### 🎬 [Flix API](https://github.com/WillamesCampos/flix-api)
+**Objective:** a REST API for a movie catalog covering movies, actors, genres and reviews, with CSV bulk import, statistics, AI-generated descriptions and 90%+ test coverage.
+**Technologies:** Python · Django · DRF · JWT · PostgreSQL · MongoDB · Celery · OpenAI · Pytest · Docker · GitHub Actions
 
-### Async & Messaging
-- Celery
-- Redis
-- RabbitMQ
-- Google Pub/Sub
-- Apache Kafka exposure
-- Asynchronous Processing
-- Background Jobs
+## Tech stack
 
-### Databases & Data
-- PostgreSQL
-- MongoDB
-- SQL
-- ORM modeling
-- Query optimization
-- Indexing and caching strategies
+| Area | Technologies |
+|---|---|
+| **Backend** | Python, Django, Django REST Framework, FastAPI, Flask, Celery, REST APIs |
+| **Architecture** | Microservices, event-driven architecture, distributed caching, async processing, API design, system design |
+| **Data & messaging** | PostgreSQL, MongoDB, Redis / Valkey, Elasticsearch, Apache Kafka, RabbitMQ, Google Cloud Pub/Sub |
+| **Cloud & DevOps** | GCP, AWS, Docker, Kubernetes, Argo CD, KEDA, GitHub Actions, GitLab CI |
+| **Quality & security** | Pytest, Unittest, E2E testing, SonarQube, Datadog, OAuth 2.0, OIDC, JWT |
+| **Also** | React, TypeScript, AI-assisted development (Claude, Cursor, spec-driven workflows) |
 
-### Cloud & DevOps
-- Docker
-- Docker Compose
-- GitHub Actions
-- CI/CD
-- AWS ECS
-- AWS CloudWatch
-- AWS S3
-- GCP Cloud Run
-- GCP Firestore
-- Google Cloud Storage
-- Artifact Registry
-- ArgoCD exposure
+## Education
 
-### AI-Assisted Development
-- Claude AI
-- Cursor
-- OpenSpec
-- Agent-Based Workflows
-- Specification-Driven Development
-- Technical planning with AI-assisted workflows
-
-### Testing & Quality
-- Pytest
-- Unittest
-- Unit and integration testing
-- Code organization
-- Maintainable architecture
-- Production-oriented development
+- 🎓 **B.Sc. in Computer Engineering**, Federal University of Sergipe (UFS), 2024
+- 📜 Concurrent and Asynchronous Programming with Python, Geek University
+- 📜 Creating RESTful APIs with Django REST Framework, Udemy
 
 ---
 
-## 🏗️ Engineering Focus
-
-I’m especially interested in:
-
-- Scalable backend architectures
-- REST APIs and backend platforms
-- Microservices and distributed systems
-- Event-driven workflows
-- Cloud-native backend services
-- Reliability, observability, and production ownership
-- AI-assisted development applied to backend engineering
-
-I enjoy working on systems where backend engineering directly impacts product quality, operational efficiency, and business outcomes.
-
----
-
-## 🤝 How I Can Contribute
-
-I add value by:
-
-- Designing and implementing robust backend APIs
-- Improving system reliability and performance
-- Building scalable backend services with Python, FastAPI, and Django
-- Refactoring systems toward cleaner and more maintainable architectures
-- Creating asynchronous processing pipelines and integration workflows
-- Supporting production systems with ownership and pragmatic problem-solving
-- Working closely with product, frontend, data, and infrastructure teams
-
-I’m comfortable joining existing codebases, understanding complex domains, and improving systems incrementally without unnecessary rewrites.
-
----
-
-## 📈 Career Direction
-
-I’m focused on remote backend engineering opportunities where I can build scalable APIs, microservices, distributed systems, cloud-native services, and event-driven workflows.
-
-My current direction is to keep a strong backend engineering core while expanding my practical use of AI-assisted development, agents, specification-driven workflows, and developer productivity tools.
-
----
-
-## ⚙️ Tech Stack
-
-### Programming Languages
-Python
-
-### Backend Frameworks
-Django • Django REST Framework • FastAPI • Flask
-
-### Databases
-PostgreSQL • MongoDB • Redis • SQL
-
-### Cloud & DevOps
-Docker • Docker Compose • AWS • GCP • GitHub Actions • CI/CD
-
-### Messaging & Async
-Celery • RabbitMQ • Google Pub/Sub • Kafka exposure
-
-### Development Tools
-Git • Linux • Postman • DBeaver • VS Code • Cursor
-
-### Observability
-Sentry • CloudWatch • Datadog
-
----
+💼 **Open to remote backend engineering roles.** Let's talk on
+[LinkedIn](https://www.linkedin.com/in/willamescampos/) or by
+[email](mailto:willwjccampos@gmail.com).
